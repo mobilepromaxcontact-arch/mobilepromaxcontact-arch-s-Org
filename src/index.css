@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Tajawal", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  direction: rtl;
+  @apply bg-[#F8F9FA] text-black transition-colors duration-300;
+}
+
+.bold-title {
+  @apply font-[800] tracking-[-0.05em] leading-none;
+}
+
+.auth-card {
+  @apply bg-white w-full max-w-md p-10 flex flex-col shadow-none;
+}
+
+.product-card {
+  @apply bg-white p-4 border border-gray-100 transition-all duration-300;
+}
+
+.product-card:hover {
+  @apply -translate-y-1 shadow-xl;
+}
+
+.primary-btn {
+  @apply bg-black text-white py-4 font-bold hover:bg-gray-800 transition-colors uppercase tracking-widest text-sm rounded-none;
+}
+
+.secondary-btn {
+  @apply bg-transparent border border-black text-black py-3 font-bold uppercase tracking-widest text-xs hover:bg-black hover:text-white transition-colors rounded-none;
+}
+
+.input-field-bold {
+  @apply w-full border-b-2 border-black py-2 focus:outline-none focus:border-blue-600 text-lg bg-transparent;
+}
+
+.input-label-bold {
+  @apply text-[10px] font-bold uppercase tracking-widest text-gray-400 mb-2 block;
+}
